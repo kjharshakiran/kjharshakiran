@@ -8,7 +8,7 @@ I run cross-company platform programs from strategy through adoption: M&A integr
 - **M&A integration:** leading the move of an acquired business onto a new brokerage platform, aligning target-state workflows across three companies.
 - **Revenue and payments:** launched a booking platform that generates $60M a year; closed $19M in revenue leakage with a zero-disruption payments migration.
 - **Delivery at scale:** 95% on-time delivery across 10 teams through standard Agile, release management and executive dashboards.
-- **AI adoption:** wrote my company's generative AI roadmap, shipped LLM agents that cut manual Product and PMO effort 50%, and teach an AI fundamentals series to the product group.
+- **AI adoption:** partnered with the AI taskforce on generative AI adoption, shipped LLM agents that cut manual Product and PMO work, and teach an AI fundamentals series to the product group.
 
 ---
 
