@@ -2,17 +2,16 @@
 
 **Senior Technical Program Manager · Applied AI/ML builder · 15+ years from real-time Linux to LLM agents**
 
-I run cross-company platform programs from strategy through adoption: M&A integration, enterprise platform migrations, payments and revenue systems. I build AI agents and ML systems on nights and weekends so the technical calls I make at work come from hands-on experience.
+I manage customer experience, sales operations and platform adoption programs and drive delivery across digital teams. I build AI agents and ML systems on nights and weekends so the technical calls I make at work come from hands-on experience.
 
 ### What I do at work
-- **M&A integration:** leading the move of an acquired business onto a new brokerage platform, aligning target-state workflows across three companies.
-- **Revenue and payments:** launched a booking platform that generates $60M a year; closed $19M in revenue leakage with a zero-disruption payments migration.
-- **Delivery at scale:** 95% on-time delivery across 10 teams through standard Agile, release management and executive dashboards.
-- **AI adoption:** partnered with the AI taskforce on generative AI adoption, shipped LLM agents that cut manual Product and PMO work, and teach an AI fundamentals series to the product group.
-
----
-
-## 🤖 AI agents & ML systems
+- **M&A ### What I do at work
+- **Customer experience:** I manage the customer experience program, setting delivery dates from team capacity and keeping product, engineering and the business aligned.
+- **Sales operations:** I help Sales Ops improve their opportunity pipeline and reporting.
+- **Platform adoption:** I'm helping the charter team adopt a new brokerage platform and leading its next phase, international quoting.
+- **Delivery:** I drive delivery across digital teams through standard Agile and release management.
+- **AI adoption:** I partner with the AI taskforce, ship LLM agents that cut manual Product and PMO work, and teach an AI fundamentals series.
+ems
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -41,7 +40,7 @@ I run cross-company platform programs from strategy through adoption: M&A integr
 
 ## 🧰 Toolbox
 
-**Program leadership:** M&A integration · platform and data migration · technical roadmaps · executive communication · risk and dependency management · Agile at scale · release management
+**Program leadership:** platform adoption · platform and data migration · technical roadmaps · executive communication · risk and dependency management · Agile at scale · release management
 
 **AI/ML:** LLM agents (Google ADK) · RAG · ML lifecycle and MLOps · drift monitoring · scikit-learn · PyTorch · Gemini and other LLM APIs
 
