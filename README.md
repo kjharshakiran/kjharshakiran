@@ -51,4 +51,4 @@ I run cross-company platform programs from strategy through adoption: M&A integr
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/harshakirankj) · Bartlesville, OK (open to remote)
+[LinkedIn](https://linkedin.com/in/harshakirankj) · Bartlesville, OK
