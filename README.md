@@ -4,7 +4,7 @@
 
 I manage customer experience, sales operations and platform adoption programs and drive delivery across digital teams. I build AI agents and ML systems on nights and weekends so the technical calls I make at work come from hands-on experience.
 
-**Featured:** 🎓 [AI & ML Mastery](https://kjharshakiran.github.io/ai-ml-mastery/), my 40-lesson applied AI/ML course site · 📘 Zero to Production, my field guide to production ML (book page coming soon)
+**Featured:** 🎓 [AI & ML Mastery](https://kjharshakiran.github.io/ai-ml-mastery/), my 40-lesson applied AI/ML course site · 📘 [Zero to Production](https://kjharshakiran.github.io/book/), my field guide to production ML
 
 ### What I do at work
 - **Customer experience:** I manage the customer experience program, setting delivery dates from team capacity and keeping product, engineering and the business aligned.
@@ -23,7 +23,7 @@ I manage customer experience, sales operations and platform adoption programs an
 | [**AI & ML Mastery**](https://github.com/kjharshakiran/ai-ml-mastery) | **[Open the live course](https://kjharshakiran.github.io/ai-ml-mastery/).** A 40-lesson, offline-first course site I built from the IITM Pravartak Applied AI/ML curriculum, with 9 capstones: tabular ML, text and image classifiers, a mini-GPT from scratch, a deployed RAG chatbot, and two end-to-end MLOps systems (feature pipelines, RF/GBM models, FastAPI serving, PSI drift monitoring, fairness checks) on synthetic data. | Python · scikit-learn · PyTorch · FastAPI · HTML/JS |
 | **JobMatch Portal** *(private)* | Job-matching portal built on the JobMatchAI pipeline: scores postings against a resume and drafts a tailored version per role. | React · LLM APIs |
 
-📘 **Zero to Production**: a 310-page field guide I wrote on taking ML systems from prototype to production, drawn from these projects.
+📘 **[Zero to Production](https://kjharshakiran.github.io/book/)**: a 310-page field guide I wrote on taking ML systems from prototype to production, drawn from these projects.
 
 ## 📈 Quant & decision tools
 
