@@ -4,14 +4,9 @@
 
 I manage customer experience, sales operations and platform adoption programs and drive delivery across digital teams. I build AI agents and ML systems on nights and weekends so the technical calls I make at work come from hands-on experience.
 
-**Featured:** 🎓 [AI & ML Mastery](https://kjharshakiran.github.io/ai-ml-mastery/), my 40-lesson applied AI/ML course site · 📘 [Zero to Production](https://kjharshakiran.github.io/book/), my field guide to production ML
+🌐 **Website:** [kjharshakiran.github.io](https://kjharshakiran.github.io/)
 
-### What I do at work
-- **Customer experience:** I manage the customer experience program, setting delivery dates from team capacity and keeping product, engineering and the business aligned.
-- **Sales operations:** I help Sales Ops improve their opportunity pipeline and reporting.
-- **Platform adoption:** I'm helping the charter team adopt a new brokerage platform and leading its next phase, international quoting.
-- **Delivery:** I drive delivery across digital teams through standard Agile and release management.
-- **AI adoption:** I partner with the AI taskforce, ship LLM agents that cut manual Product and PMO work, and teach an AI fundamentals series.
+**Featured:** 🎓 [AI & ML Mastery](https://kjharshakiran.github.io/ai-ml-mastery/), my 40-lesson applied AI/ML course site · 📘 [Zero to Production](https://kjharshakiran.github.io/book/), my field guide to production ML
 
 ---
 
